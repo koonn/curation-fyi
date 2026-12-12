@@ -54,5 +54,6 @@
   keywords_ja: [組織, 採用, チーム, 開発生産性, マネジメント, スクラム]
 - slug: paper
   name: 論文
+  description: 論文そのもの、または論文の内容を紹介・検討する記事
   keywords_en: []
   keywords_ja: []

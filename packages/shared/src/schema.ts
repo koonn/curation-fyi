@@ -120,6 +120,8 @@ export interface SourceExclude {
 export interface Tag {
   slug: string;
   name: string;
+  /** 名前だけでは範囲が決まらないタグの定義。LLMタグ付けのタグ一覧に名前と並べて載る */
+  description?: string;
   /** 単語境界マッチ（大文字小文字無視） */
   keywords_en: string[];
   /** 部分文字列マッチ */
