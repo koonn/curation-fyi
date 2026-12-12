@@ -1,19 +1,32 @@
-import { Type } from "@google/genai";
+import { Type, type Schema } from "@google/genai";
 import type { Article, Tag } from "@curation-fyi/shared";
 import { BATCH_SIZE, chunk, type LlmRunner, LlmStopError } from "../llm/gemini.ts";
 
-/** レスポンスの形。記事は index で対応づける（順序ズレ・件数不足で他の記事を巻き込まないため） */
-const RESPONSE_SCHEMA = {
-  type: Type.ARRAY,
-  items: {
-    type: Type.OBJECT,
-    properties: {
-      i: { type: Type.INTEGER, description: "記事番号" },
-      tags: { type: Type.ARRAY, items: { type: Type.STRING } },
+/** 1記事に付けるタグの上限。プロンプトの「0〜3個」とスキーマの maxItems で共有する */
+const MAX_TAGS = 3;
+
+/**
+ * レスポンスの形。記事は index で対応づける（順序ズレ・件数不足で他の記事を巻き込まないため）。
+ * タグは taxonomy の slug に限り、0〜MAX_TAGS 個に絞る（プロンプトの指示をスキーマでも縛る）。
+ * モデルがスキーマを守りきる保証は無いので、knownTags() の事後フィルタも残す
+ */
+function responseSchema(taxonomy: Tag[]): Schema {
+  return {
+    type: Type.ARRAY,
+    items: {
+      type: Type.OBJECT,
+      properties: {
+        i: { type: Type.INTEGER, description: "記事番号" },
+        tags: {
+          type: Type.ARRAY,
+          maxItems: String(MAX_TAGS),
+          items: { type: Type.STRING, format: "enum", enum: taxonomy.map((t) => t.slug) },
+        },
+      },
+      required: ["i", "tags"],
     },
-    required: ["i", "tags"],
-  },
-};
+  };
+}
 
 interface TagAnswer {
   i: number;
@@ -21,11 +34,14 @@ interface TagAnswer {
 }
 
 function buildPrompt(articles: Article[], taxonomy: Tag[]): string {
-  const tagList = taxonomy.map((t) => `- ${t.slug}: ${t.name}`).join("\n");
+  // 定義（description）があるタグは、名前だけでは範囲が決まらないものなので一緒に渡す
+  const tagList = taxonomy
+    .map((t) => `- ${t.slug}: ${t.name}${t.description ? `（${t.description}）` : ""}`)
+    .join("\n");
   const articleList = articles
     .map((a, i) => `${i}. タイトル: ${a.title}\n   要約: ${a.summary ?? "（なし）"}`)
     .join("\n");
-  return `以下の技術記事それぞれに合うタグを、タグ一覧から0〜3個選んでください。
+  return `以下の技術記事それぞれに合うタグを、タグ一覧から0〜${MAX_TAGS}個選んでください。
 どれにも合わなければ空配列にしてください。記事番号 i は入力のものをそのまま返してください。
 全 ${articles.length} 件について、漏れなく1件ずつ返してください。
 
@@ -84,10 +100,11 @@ export async function tagWithLlm(
   }
 
   const judgedAt = new Date().toISOString();
+  const schema = responseSchema(taxonomy);
   for (const batch of chunk(candidates, BATCH_SIZE)) {
     let answers: TagAnswer[] | null;
     try {
-      answers = await runner.json<TagAnswer[]>(buildPrompt(batch, taxonomy), RESPONSE_SCHEMA);
+      answers = await runner.json<TagAnswer[]>(buildPrompt(batch, taxonomy), schema);
     } catch (e) {
       if (e instanceof LlmStopError) {
         result.stopped = e;

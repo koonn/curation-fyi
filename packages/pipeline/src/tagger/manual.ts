@@ -6,7 +6,10 @@ import { loadAllSources } from "../sources.ts";
 import { loadExisting, saveAll } from "../store.ts";
 import { loadTaxonomy } from "./rules.ts";
 
-/** 1回のエクスポートで出す既定件数。LLM経路の MAX_LLM_PER_RUN と揃える */
+/**
+ * 1回のエクスポートで出す既定件数。当初は LLM 経路の1回の上限（旧 MAX_LLM_PER_RUN = 100）と揃えていた。
+ * Gemini への載せ替え後の LLM 経路の上限は MAX_REQUESTS_PER_RUN × BATCH_SIZE（llm/gemini.ts）で、もう揃っていない
+ */
 const DEFAULT_LIMIT = 100;
 /** 作業ファイルを読みやすく保つため要約はここで切る */
 const SUMMARY_CHARS = 300;
