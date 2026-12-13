@@ -1192,6 +1192,7 @@
   fetcher: kaggle_api
   kaggle:
     feed: blog
+  # 最新の投稿は 2026-06-09。2027-03 に見直し、それまで新着0件なら外す（2026-12-13 決定）
   enabled: true
 
 - id: kaggle-writeups
@@ -1212,9 +1213,17 @@
   fetcher: kaggle_api
   kaggle:
     feed: discussions
-    # 仮の値。hot 20件のうち write-up 以外の13件を目視し、10票以上でノイズ1件・良い投稿の取りこぼし3件
-    # （2026-11-14）。1〜2週間運用して実物を見て決め直す
+    # 2026-12-13 に実データで見直して10のまま。下げても上げてもノイズの割合はほぼ変わらない（docs/sources.md）
     min_votes: 10
+  # 運営への要望・不具合・お礼・お祝い。語の境界を付けないと competition や request_id に当たる（docs/sources.md）
+  exclude:
+    title_matches:
+      - '\brequest(s|ed|ing)?\b'
+      - '\bstuck in\b'
+      - '\bpetition'
+      - '\bextend'
+      - '\bcongratulations?\b'
+      - '\bthank'
   enabled: true
 
 # 追加を見送った候補（2026-08-22 実測）。再検討するときは同じURLを測り直すこと
