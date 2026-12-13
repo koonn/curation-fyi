@@ -139,6 +139,8 @@ export interface Metrics {
   hn_points?: number;
   hn_comments?: number;
   hatebu_count?: number;
+  /** Kaggle の Topic の票数（kaggle-discussions / kaggle-writeups）。hot で見るたびに最新の値へ上書きされる */
+  kaggle_votes?: number;
 }
 
 export interface Article {

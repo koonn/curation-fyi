@@ -116,6 +116,8 @@ async function fetchTopics(config: KaggleConfig): Promise<FetchedItem[]> {
       summary: null,
       published_at: published,
       language: "en",
+      // しきい値の見直しを data/ だけでできるように票数を残す（記事の質と票数の関係を測るため）
+      metrics: { kaggle_votes: votes },
     });
   }
   return items;
