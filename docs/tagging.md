@@ -47,8 +47,8 @@ CI では repo の GitHub Secrets の `GEMINI_API_KEY` を使う（設定済み�
 どの制限に当たったかは `QuotaExceededError.detail` としてログに出るので、
 「打ち切られた」だけで終わらず理由まで読める（`packages/pipeline/src/llm/gemini.ts`）。
 
-**429で待って再開する処理はまだ入っていない**（積み残しが15リクエスト未満に収まっている間は当たらない）。
-Issue #2 の和訳バックフィル（1,578件＝64リクエスト）が乗ると確実に当たるので、そこまでには要対応。
+429 の再試行には[和訳と共通の処理](translation.md#クォータに当たったときの挙動)を使う。
+当初の和訳バックフィルは手動で完了し、実行予算の追加調整は見送った。[Issue #4 の終了時の確認](https://github.com/koonn/curation-fyi/issues/4#issuecomment-7994749221)
 
 ## ③ 手動（APIキーがない場合の正規手順）
 
