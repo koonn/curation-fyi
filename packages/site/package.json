@@ -11,18 +11,18 @@
   },
   "dependencies": {
     "@astrojs/preact": "^5.1.5",
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/rss": "^4.0.20",
     "@curation-fyi/shared": "workspace:*",
-    "@tailwindcss/vite": "^4.1.0",
-    "astro": "^5.13.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^5.18.2",
     "preact": "^10.29.8",
-    "tailwindcss": "^4.1.0",
-    "yaml": "^2.7.0"
+    "tailwindcss": "^4.3.5",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.4",
-    "@pagefind/default-ui": "^1.5.2",
-    "pagefind": "^1.5.2",
-    "typescript": "^5.7.0"
+    "@astrojs/check": "^0.9.12",
+    "@pagefind/default-ui": "^1.6.0",
+    "pagefind": "^1.6.0",
+    "typescript": "^5.9.3"
   }
 }
