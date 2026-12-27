@@ -2,7 +2,8 @@ name: collect
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    # 毎時0分は混み合い、定期実行が遅れたり落ちたりする（GitHub Actions の schedule の注意書き）
+    - cron: "17 */6 * * *"
   workflow_dispatch:
 
 permissions:
