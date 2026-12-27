@@ -192,6 +192,10 @@ export async function fetchHtmlList(
   if (!listHtml) throw new Error(`一覧ページを取得できない: ${listUrl}`);
 
   const candidates = extractCandidates(listHtml, listUrl, source).slice(0, config.max_items ?? DEFAULT_MAX_ITEMS);
+  // 既知の記事も候補には入るので、0件は「新着なし」ではなく一覧の構造か設定のずれ
+  if (candidates.length === 0) {
+    throw new Error(`一覧から記事リンクを1件も取り出せない: ${listUrl}`);
+  }
   // 既知のURLは記事ページを取りに行かない。2回目以降は一覧1リクエストで終わる
   const fresh = candidates.filter((c) => !known.has(c.url));
 

@@ -512,7 +512,8 @@
     # /news/ のトップは当日分しかリンクしない。個別ページのサイドバーが全件を持つので
     # そちらを一覧として使う。日付は slug（news260821 = 2026-08-21）から取る
     list_url: https://api-docs.deepseek.com/news/news260821
-    link_pattern: "^/news/news\\d{6}$"
+    # 2026-12-28: 一覧の href が末尾スラッシュ付き（/news/news261214/）になっていたので、どちらも受ける
+    link_pattern: "^/news/news\\d{6}/?$"
     date_from_slug: "news(\\d{2})(\\d{2})(\\d{2})$"
     title_strip: " \\| DeepSeek API Docs$"
   enabled: true
