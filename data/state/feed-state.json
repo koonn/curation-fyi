@@ -9,175 +9,175 @@
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "cloudflare-blog": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "stripe-blog": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "martinfowler": {
     "etag": "\"2fa73-663654395c740\"",
     "last_modified": "Thu, 24 Dec 2026 18:20:37 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "jxck": {
     "etag": "\"6b361586-add5\"",
     "last_modified": "Thu, 31 Dec 2026 08:42:46 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "hn-frontpage": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "hatena-hotentry-it": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "arxiv-cs": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "github-engineering": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "netflix-techblog": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "airbnb-engineering": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "slack-engineering": {
     "etag": "W/\"6d6531d50059308508443f31b2e6a328\"",
     "last_modified": "Wed, 09 Dec 2026 21:26:28 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "spotify-engineering": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "dropbox-tech": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "meta-engineering": {
     "etag": "W/\"437ba932d9ec76687a65c82312369123\"",
     "last_modified": "Mon, 28 Dec 2026 17:00:26 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "discord-engineering": {
     "etag": null,
     "last_modified": "Sun, 27 Dec 2026 18:42:47 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "vercel-blog": {
-    "etag": "W/\"652a8c182324957d1168ce5c227ef143\"",
+    "etag": "W/\"d6a0da818e1c5f602d87bd536851e2ee\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "line-yahoo-tech": {
     "etag": "W/\"a64288bddfc615b6ff0bf3582baa380f\"",
     "last_modified": "Wed, 30 Dec 2026 05:03:54 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "cyberagent-developers": {
     "etag": "\"eb7e494e3a3f62a700c8a8b7eeba6837-gzip\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "hatena-developer": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "zozo-techblog": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "moneyforward-dev": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "smarthr-tech": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "dena-engineering": {
     "etag": "W/\"6b2e063c-1100c8\"",
     "last_modified": "Fri, 25 Dec 2026 05:59:24 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "freee-developers": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "simonwillison": {
     "etag": null,
     "last_modified": "Wed, 30 Dec 2026 12:44:22 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "overreacted": {
     "etag": "W/\"2812a668ccd4dd78455a5e8fdb2c2bb1\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "naoya": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "azukiazusa": {
     "etag": "W/\"c2e974b0f6a60a2a66269d3fd2fd1703\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "acm-queue": {
     "etag": "W/\"153d-65a2bcb6a4fda\"",
@@ -189,156 +189,156 @@
     "etag": "\"bf03f916c599b911564c9cbfb1669ab5\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "amazon-science": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "google-research": {
     "etag": null,
     "last_modified": "Wed, 23 Dec 2026 15:21:00 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "google-deepmind": {
-    "etag": "\"59ks8g\"",
+    "etag": "\"-c_ZNg\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "nvidia-developer": {
     "etag": "\"b96bfe2ecf0662859c6cf932db9eb979\"",
     "last_modified": "Mon, 21 Dec 2026 21:03:59 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "apple-machine-learning": {
     "etag": "W/\"6b2ad62c-26e6\"",
     "last_modified": "Tue, 22 Dec 2026 19:57:32 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "aws-architecture": {
     "etag": null,
     "last_modified": "Wed, 30 Dec 2026 18:17:22 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "microsoft-devblogs": {
     "etag": "W/\"0fd707850c431dce51a3ca3bc3937db8\"",
     "last_modified": "Tue, 22 Dec 2026 22:31:05 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "microsoft-research": {
-    "etag": "\"e87e5a35796d6248dd441ecaf01eb941\"",
-    "last_modified": "Thu, 31 Dec 2026 11:31:36 GMT",
+    "etag": "\"2bd81c07258adc8dddb98b54ee44dc93\"",
+    "last_modified": "Thu, 31 Dec 2026 18:48:52 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "karpathy": {
     "etag": "W/\"1df4ea8371c90878f98927e8b652e2b8\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "openai-news": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "openai-developers": {
     "etag": "W/\"fe93ebcccbfc66c469f7a7232129683e\"",
     "last_modified": "Tue, 29 Dec 2026 12:18:12 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "palantir-blog": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "cursor-changelog": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "anthropic-release-notes": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "manus": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "napkin-ai": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "deepseek-news": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "arxiv-stat": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "arxiv-econ": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "statmodeling": {
     "etag": "W/\"c7531aea2e8884fc7e361b58c60fdf84\"",
     "last_modified": "Thu, 31 Dec 2026 14:13:57 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "tjo-hatena": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "note-hik0107": {
-    "etag": "W/\"95f6859cf9b1f64a99d16d6866425613\"",
+    "etag": "W/\"633ac98e863903aa00d1242aa01a6176\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "alexandracooks": {
     "etag": null,
     "last_modified": "Wed, 30 Dec 2026 13:40:39 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "blog-ayjay": {
     "etag": "\"0a258642ba6d5e951c025edeb77bd4ae-gzip\"",
     "last_modified": "Wed, 30 Dec 2026 17:25:50 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "bookandsword": {
     "etag": "\"7b3ef902dc25d805dfb8e15451b06fb4\"",
     "last_modified": "Fri, 25 Dec 2026 22:44:47 GMT",
-    "consecutive_failures": 10,
+    "consecutive_failures": 11,
     "last_success": "2026-12-27T12:44:36.516Z"
   },
   "cecilycarver-substack": {
@@ -348,28 +348,28 @@
     "last_success": "2026-08-23T14:48:12.250Z"
   },
   "defector": {
-    "etag": "W/\"i9yhwx2bcink5\"",
+    "etag": "W/\"w8kov4h82gkzy\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "dgmyers-blogspot": {
     "etag": "W/\"34930e6882a31c8b8f2c7c8fc37400d97f3b469935d70e52cec8ed2141acde8d\"",
     "last_modified": "Sat, 26 Dec 2026 08:13:07 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "doyouwriteunderyourownname-blogspot": {
-    "etag": "W/\"e7a651f5ae9a3d37c9b6f5de8b2738dd6230151a7e75c55339b0e39bffc14625\"",
-    "last_modified": "Wed, 30 Dec 2026 16:33:19 GMT",
+    "etag": "W/\"84c53b9892c582b261371ddf407341ebbf84df059d60fc41461508b6dd0dcfdb\"",
+    "last_modified": "Thu, 31 Dec 2026 21:41:15 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "familyinequality-wordpress": {
     "etag": null,
     "last_modified": "Wed, 30 Dec 2026 01:30:21 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "gelliottmorris-substack": {
     "etag": "W/\"9ccc7-mXAxSQp4wzMFWlOn2pRdZ/GHgcE\"",
@@ -381,91 +381,91 @@
     "etag": null,
     "last_modified": "Wed, 25 Nov 2026 17:38:33 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "justthesocialfacts-blogspot": {
-    "etag": "W/\"3be41bd024304924f7ea5227e82ff9e1f7446db14f281d0376fee68cf996f41c\"",
-    "last_modified": "Thu, 31 Dec 2026 14:23:51 GMT",
+    "etag": "W/\"ddbd53b94bfcae891a0716bf56285698c6e318fc216e0c5ee655e7a997dac687\"",
+    "last_modified": "Thu, 31 Dec 2026 23:37:21 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "languagelog-ldc-upenn": {
     "etag": "\"b04a6dc65983f8149f4178c3395875ce-gzip\"",
     "last_modified": "Sun, 27 Dec 2026 17:28:32 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "madeinamericathebook-wordpress": {
     "etag": null,
     "last_modified": "Tue, 01 Dec 2026 17:46:01 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "marginalrevolution": {
-    "etag": "\"847a3701e6bd989f30b1ed1d993126e5\"",
-    "last_modified": "Thu, 31 Dec 2026 14:05:13 GMT",
+    "etag": "\"7ca3532ea7dd7493efa0828c5831177d\"",
+    "last_modified": "Thu, 31 Dec 2026 16:51:21 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "montclairsoci-blogspot": {
     "etag": "W/\"a25d54a6a2be0203d3de64e53820c2bc0bf9a12403819f80a0510c6a9c43a5fd\"",
     "last_modified": "Mon, 28 Dec 2026 06:51:53 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "mporcius-blogspot": {
-    "etag": "W/\"d7282e4a4c63755cf2ce8dac01cc14a1f8e294168df16c9090b64d24b23702dd\"",
-    "last_modified": "Thu, 31 Dec 2026 03:01:47 GMT",
+    "etag": "W/\"e5998a2abc82ed438d9a896096844fcddd08face687cc38277624096778cc880\"",
+    "last_modified": "Thu, 31 Dec 2026 21:46:59 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "namerology": {
     "etag": "\"4bd086f2114c9758e61e5ecd241c1e8b\"",
     "last_modified": "Tue, 22 Dec 2026 18:01:39 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "neglectedbooks": {
     "etag": "\"9dea5eeb7bef08f0fcf1c7490b2057ad\"",
     "last_modified": "Tue, 29 Dec 2026 15:20:23 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "nevalalee-wordpress": {
     "etag": null,
     "last_modified": "Wed, 26 Aug 2026 14:50:48 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "newsfromme": {
-    "etag": "W/\"b822147d41ce3ceb6e354886795f1928\"",
-    "last_modified": "Thu, 31 Dec 2026 03:06:43 GMT",
+    "etag": "W/\"333830fd6e4c830b53e1483a074d599b\"",
+    "last_modified": "Thu, 31 Dec 2026 17:37:57 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "plagiarismtoday": {
     "etag": "\"86f57f3ff77dd17a75282123355e9603\"",
     "last_modified": "Tue, 22 Dec 2026 20:42:22 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "postsecret": {
     "etag": "W/\"123c6052c4aec29e0c0afe4e3a6d2d80\"",
     "last_modified": "Fri, 25 Dec 2026 22:53:15 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "psychobabble200-blogspot": {
     "etag": "W/\"b1b3b86210dbe15fa120ab3aca191586dc8a60f4a7f0b2f201823808ea14c327\"",
     "last_modified": "Tue, 29 Dec 2026 00:09:36 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "quoteinvestigator": {
-    "etag": "W/\"dc54c4b3a18bacb9ee5d7c839ccf7e54\"",
-    "last_modified": "Tue, 29 Dec 2026 14:50:52 GMT",
+    "etag": "W/\"2e7326d961d0875fe8d43ce9ae6d0959\"",
+    "last_modified": "Thu, 31 Dec 2026 17:55:46 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "rajivsethi-substack": {
     "etag": "W/\"53eac-VO+79KKwGJFspm13z7abWWvVO9o\"",
@@ -495,103 +495,103 @@
     "etag": null,
     "last_modified": "Mon, 28 Dec 2026 13:00:36 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "404media": {
     "etag": "W/\"1e902-Rzw68uSxWlUZ9upLvXj5ErEPlh8\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "baseballwithr-wordpress": {
     "etag": null,
     "last_modified": "Wed, 18 Nov 2026 00:23:09 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "blog-djnavarro": {
     "etag": "W/\"6ad5e09e-3cee\"",
     "last_modified": "Mon, 19 Oct 2026 09:19:26 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "blog-rinesi": {
     "etag": null,
     "last_modified": "Wed, 30 Dec 2026 15:29:07 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "cold-takes": {
     "etag": "W/\"a549b-JCrE3ZoDqK08Z4YjxWp64qkfqeg\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "critical-inference": {
     "etag": null,
     "last_modified": "Mon, 14 Apr 2025 18:47:56 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "danluu": {
     "etag": "W/\"6b34fcac-65347a\"",
     "last_modified": "Wed, 30 Dec 2026 12:44:28 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "dansblog-netlify": {
     "etag": "W/\"8379ca168ef2f456de3a7f84cbe9d21c-ssl\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "datacolada": {
     "etag": "W/\"726f96beeaf17ed6adf9f6c2664eec54\"",
     "last_modified": "Thu, 19 Nov 2026 13:38:04 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "deevybee-blogspot": {
-    "etag": "W/\"65df02ad01f903a67a756a081408e953ff7c1c298ec9d55c0eac4781b19f963a\"",
-    "last_modified": "Thu, 31 Dec 2026 08:34:04 GMT",
+    "etag": "W/\"e41a97685d27f36ef94d9607332726bd8aeff759f1bf9243353ab193a1ffa42c\"",
+    "last_modified": "Thu, 31 Dec 2026 20:51:38 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "eighteenthelephant": {
     "etag": null,
-    "last_modified": "Sun, 20 Dec 2026 22:01:08 GMT",
+    "last_modified": "Thu, 31 Dec 2026 18:14:23 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "errorstatistics": {
     "etag": null,
     "last_modified": "Wed, 23 Dec 2026 19:43:07 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "fharrell": {
     "etag": "W/\"2452a275306341380a924f3a5d07638c-ssl\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "gojiberries": {
     "etag": "W/\"2a421-42m6oT4sa4vYW3SnEw78jJMJ0do\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "idlewords": {
     "etag": "\"4333d-662e15ab59469-gzip\"",
     "last_modified": "Fri, 18 Dec 2026 04:58:09 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "inframethodology-cbs": {
     "etag": "\"9cf4c839b603a91627817c0b711a01c2\"",
     "last_modified": "Mon, 14 Dec 2026 12:08:27 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "jamesclaims-substack": {
     "etag": "W/\"9088a-N6ZikhvDxLtsu6USVbU/GQQ3+mE\"",
@@ -601,69 +601,69 @@
   },
   "johncarlosbaez-wordpress": {
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 13:59:01 GMT",
+    "last_modified": "Thu, 31 Dec 2026 23:10:13 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "johndcook": {
     "etag": "W/\"cf017b9edf873cdb7863b7f89af00856\"",
     "last_modified": "Thu, 31 Dec 2026 12:18:14 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "judgmentmisguided-blogspot": {
     "etag": "W/\"1efc6e4a757130eefe7d6bb046d8fce8565313926cc0b1cb4045a8cfd3ead2fd\"",
     "last_modified": "Sun, 18 Oct 2026 20:15:14 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "junkcharts": {
     "etag": "W/\"b1604-rYHCV5oBCLhFq7jY4fk4aTqklsU\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "kieranhealy": {
     "etag": "\"47938-663edb89beeee\"",
     "last_modified": "Thu, 31 Dec 2026 13:08:35 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "ludic-mataroa": {
     "etag": null,
     "last_modified": "Sat, 18 Jul 2026 00:00:00 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "notstatschat-rbind": {
     "etag": "W/\"14b89e76cc5f6a3c4d84720d40667702-ssl\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "observationalepidemiology-blogspot": {
-    "etag": "W/\"f41f651594d89c76ae8ded6248e56fa605fe66a7aea5c003bfcf8731e0cac04a\"",
-    "last_modified": "Thu, 31 Dec 2026 12:30:00 GMT",
+    "etag": "W/\"d56776843e9be5ab8c73d299c0f0d57812ee0f8390528e4216a44228627dabb4\"",
+    "last_modified": "Thu, 31 Dec 2026 21:46:22 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "retractionwatch": {
     "etag": "\"d55f64f0b20f7fcf681d39cfee3c745a\"",
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "roadtolarissa": {
     "etag": "W/\"6b3282fa-a88e\"",
     "last_modified": "Mon, 28 Dec 2026 15:40:42 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "steamtraen-blogspot": {
     "etag": "W/\"1e16635d856f2aec39585623b7f0bff7669fda63f3cd5be1f62ebf124eea241c\"",
     "last_modified": "Sun, 27 Dec 2026 23:10:42 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "theartofinsight-substack": {
     "etag": "W/\"3d029-53YIEwDUamhHw6GavxTTHERNFr0\"",
@@ -678,51 +678,51 @@
     "last_success": "2026-08-23T14:48:12.250Z"
   },
   "xianblog-wordpress": {
-    "etag": "W/\"6de66428292c489a5f6c5d9a45a51027\"",
-    "last_modified": "Wed, 30 Dec 2026 23:27:28 GMT",
+    "etag": "W/\"5a706d432ee00b2398e13d0233360e42\"",
+    "last_modified": "Thu, 31 Dec 2026 23:01:25 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "stripe-engineering": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "humanlayer": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "paulgraham": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "econ101": {
     "etag": "W/\"50c3bd38269b381a43227729308d3796\"",
     "last_modified": "Wed, 30 Dec 2026 23:27:02 GMT",
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "kaggle-blog": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "kaggle-writeups": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   },
   "kaggle-discussions": {
     "etag": null,
     "last_modified": null,
     "consecutive_failures": 0,
-    "last_success": "2026-12-31T14:32:02.022Z"
+    "last_success": "2026-12-31T23:36:58.579Z"
   }
 }
